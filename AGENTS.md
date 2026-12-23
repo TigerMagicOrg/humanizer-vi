@@ -2,6 +2,14 @@
 
 This file explains how to change Humanizer without breaking its package or prompt.
 
+## Project goal
+
+Build `humanizer-vi`, a version of the Humanizer skill made for Vietnamese. The skill must find signs of AI writing in Vietnamese text and rewrite it so it reads as if a Vietnamese writer wrote it.
+
+When you change the skill, put Vietnamese first: base patterns, watched phrases, and examples on how Vietnamese is really written, not on word-for-word translations of the English ones.
+
+The rest of this guide comes from the original Humanizer repo. If a rule conflicts with this goal, the goal wins.
+
 ## What this repo contains
 
 Humanizer is an agent skill written in Markdown. `SKILL.md` is the prompt that agents read. The repo has no build step.
