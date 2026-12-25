@@ -1,2 +1,8 @@
 # GitHub CLI reads the Git tree. ZIP installs need only the root skill.
 /skills export-ignore
+# Keep discussion and session files out of ZIP installs.
+/DISCUSSION.md export-ignore
+/TONG-HOP.md export-ignore
+/discussion-status.json export-ignore
+/scripts/discuss.py export-ignore
+/helper export-ignore
